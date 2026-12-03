@@ -76,12 +76,12 @@ I am a software engineer focused on building resilient, low-bandwidth, and offli
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Caytomahamed&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="Caytomahamed GitHub statistics showing contributions and activity" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Caytomahamed&layout=compact&theme=github_dark&hide_border=true" alt="Caytomahamed most used programming languages" width="48%"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=Caytomahamed&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="Caytomahamed GitHub statistics showing contributions and activity" width="48%"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Caytomahamed&layout=compact&theme=github_dark&hide_border=true" alt="Caytomahamed most used programming languages" width="48%"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Caytomahamed&theme=github-dark-blue&hide_border=true" alt="Caytomahamed GitHub contribution streak statistics" width="60%"/>
+  <img src="https://streak-stats.demolab.com?user=Caytomahamed&theme=github-dark-blue&hide_border=true" alt="Caytomahamed GitHub contribution streak statistics" width="60%"/>
 </p>
 
 ---

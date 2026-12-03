@@ -1,0 +1,19 @@
+name: Generate GitHub Stats
+on:
+  schedule:
+    - cron: '0 0 * * *' # Runs daily at midnight
+  workflow_dispatch:
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: stats-organization/github-readme-stats-action@v1
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          cards: |
+            stats: ?username=Caytomahamed&show_icons=true&theme=github_dark&hide_border=true
+            top-langs: ?username=Caytomahamed&layout=compact&theme=github_dark&hide_border=true
